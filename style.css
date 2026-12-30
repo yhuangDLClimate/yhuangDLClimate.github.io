@@ -57,3 +57,4 @@ body{background:#f4f4f4;color:#263944;font-family:-apple-system,BlinkMacSystemFo
 .publication-group summary{color:#0065bd}.news-item time{color:#335c7a}
 footer{background:#003359}.footer-inner p,.footer-links span{color:#c3d9e8}footer a{color:#e4f2ff}
 a:focus-visible{outline-color:#0065bd}
+.footer-keywords{flex-basis:100%;margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25)}.footer-inner{flex-wrap:wrap}.footer-keywords>span{display:block;color:#c3d9e8;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}.footer-keywords .research-keywords{margin-bottom:0}.footer-keywords .research-keywords li{background:transparent;color:#e4f2ff;border-color:#789fbd}
